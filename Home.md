@@ -38,14 +38,19 @@ Choose 19.0.0 Current and download.
 
 ## Creating the first app
 
-After Node.js has downloaded one simply needs to open a powershell window in the directory where they want their app to be created (hold shift and right click to open a powershell window in a folder). 
+* After Node.js has downloaded one simply needs to open a powershell window in the directory where they want their app to be created (hold shift and right click to open a powershell window in a folder). 
 
 ![image](https://user-images.githubusercontent.com/77250752/199342095-0b311551-cb43-4d44-96c9-153de80c11e7.png)
 
 
-The command to create a new react app is - npm create-react-app react-basics
+* The command to create a new react app is - npm create-react-app react-basics
+![image](https://user-images.githubusercontent.com/77250752/199342302-511d4a88-fcf8-4c1f-bdfb-4a37df53df4b.png)
 
-This line of code is the Node Package Manager creating a basic react app inside the folder you specified naming it whatever you put after app, in this case it is called react basics.
 
-This will download all the necessary components for a prebuilt React app. I find it easiest to open the Folder this is contained in with VS Code and then using the terminal start the app (npm start). There are certainly other ways to run and open the app as well.
+* This line of code is the Node Package Manager creating a basic react app inside the folder you specified naming it whatever you put after app, in this case it is called react basics.
 
+* This will download all the necessary components for a prebuilt React app. I find it easiest to open the folder this is contained in with VS Code and then using the terminal start the app (npm start). There are certainly other ways to run and open the app as well.
+![image](https://user-images.githubusercontent.com/77250752/199342669-47e7cba2-92d7-45ce-b2a0-36da1479f845.png)
+
+* If you do not see the terminal when opening VS Code it can be opened by going to the top of your screen, selecting Terminal, and clicking New Terminal.
+![image](https://user-images.githubusercontent.com/77250752/199343030-534ff8a1-d2c3-4625-9608-7c12256ec16c.png)
