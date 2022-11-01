@@ -1,0 +1,38 @@
+
+
+Getting Started
+
+What You Should Already Know
+Before starting with React.JS, you should have intermediate experience in:
+
+HTML
+CSS
+JavaScript
+
+What is React?
+React, sometimes referred to as a frontend JavaScript framework, is a JavaScript library created by Facebook.
+
+React is a tool for building UI components.
+
+How does React Work?
+React creates a VIRTUAL DOM in memory.
+
+Instead of manipulating the browser's DOM directly, React creates a virtual DOM in memory, where it does all the necessary manipulating, before making the changes in the browser DOM.
+
+React only changes what needs to be changed!
+
+React finds out what changes have been made, and changes only what needs to be changed.
+
+Node.js
+
+Node.js® is an open-source, cross-platform JavaScript runtime environment.
+Node is required for React.
+It can be downloaded here --- https://nodejs.org/en/
+
+Creating the first app
+
+After Node.js has downloaded one simply needs to open a powershell window in the directory where they want their app to be created (hold shift and right click to open a powershell window in a folder). 
+The command to create a new react app is - npm create-react-app react-basics
+This line of code is the Node Package Manager creating a basic react app inside the folder you specified naming it whatever you put after app, in this case it is called react basics.
+This will download all the necessary components for a prebuilt React app. I find it easiest to open the Folder this is contained in with VS Code and then using the terminal start the app (npm start). There are certainly other ways to run and open the app as well.
+
