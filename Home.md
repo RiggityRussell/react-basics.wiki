@@ -1,13 +1,13 @@
 
 
-#                                                                        Getting Started
+# Getting Started
 
 ##  What You Should Already Know
 Before starting with React.JS, you should have intermediate experience in:
 
-HTML
-CSS
-JavaScript
+* HTML
+* CSS
+* JavaScript
 
 ## What is React?
 React, sometimes referred to as a frontend JavaScript framework, is a JavaScript library created by Facebook.
@@ -26,7 +26,9 @@ React finds out what changes have been made, and changes only what needs to be c
 ## Node.js
 
 Node.js® is an open-source, cross-platform JavaScript runtime environment.
+
 Node is required for React.
+
 It can be downloaded here --- https://nodejs.org/en/
 
 ## Creating the first app
