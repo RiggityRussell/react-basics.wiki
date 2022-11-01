@@ -39,7 +39,13 @@ Choose 19.0.0 Current and download.
 ## Creating the first app
 
 After Node.js has downloaded one simply needs to open a powershell window in the directory where they want their app to be created (hold shift and right click to open a powershell window in a folder). 
+
+![image](https://user-images.githubusercontent.com/77250752/199342095-0b311551-cb43-4d44-96c9-153de80c11e7.png)
+
+
 The command to create a new react app is - npm create-react-app react-basics
+
 This line of code is the Node Package Manager creating a basic react app inside the folder you specified naming it whatever you put after app, in this case it is called react basics.
+
 This will download all the necessary components for a prebuilt React app. I find it easiest to open the Folder this is contained in with VS Code and then using the terminal start the app (npm start). There are certainly other ways to run and open the app as well.
 
