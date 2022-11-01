@@ -42,8 +42,13 @@ Choose 19.0.0 Current and download.
 
 ![image](https://user-images.githubusercontent.com/77250752/199342095-0b311551-cb43-4d44-96c9-153de80c11e7.png)
 
+### Creating the app from repository (recommended).
+This is place holder text.
+
+### Creating the app from scratch.
 
 * The command to create a new react app is - `npx create-react-app react-basics`
+
 ![image](https://user-images.githubusercontent.com/77250752/199344552-c3669a28-d9b1-4172-8c1d-f09f8aeed8be.png)
 
 * This line of code is the Node Package Manager creating a basic react app inside the folder you specified naming it whatever you put after app, in this case it is called react basics.
@@ -57,3 +62,6 @@ Choose 19.0.0 Current and download.
 ![image](https://user-images.githubusercontent.com/77250752/199343030-534ff8a1-d2c3-4625-9608-7c12256ec16c.png)
 
 *  Using the terminal start the app by typing - `npm start`
+
+This will start the app, and you can see it running in your browser.
+
