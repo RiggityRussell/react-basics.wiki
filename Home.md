@@ -57,11 +57,13 @@ This is place holder text.
 
 ![image](https://user-images.githubusercontent.com/77250752/199342669-47e7cba2-92d7-45ce-b2a0-36da1479f845.png)
 
-* You will have to use the Terminal to access a React App while creating it, if you do not see the terminal when opening VS Code it can be opened by going to the top of your screen, selecting Terminal, and clicking New Terminal.
+* You will have to use the Terminal to access a React App. If while creating it you do not see the terminal when opening VS Code it can be opened by going to the top of your screen, selecting Terminal, and clicking New Terminal.
 
 ![image](https://user-images.githubusercontent.com/77250752/199343030-534ff8a1-d2c3-4625-9608-7c12256ec16c.png)
 
 *  Using the terminal start the app by typing - `npm start`
 
 This will start the app, and you can see it running in your browser.
+
+
 
