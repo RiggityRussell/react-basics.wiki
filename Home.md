@@ -50,7 +50,9 @@ Choose 19.0.0 Current and download.
 * This line of code is the Node Package Manager creating a basic react app inside the folder you specified naming it whatever you put after app, in this case it is called react basics.
 
 * This will download all the necessary components for a prebuilt React app. I find it easiest to open the folder this is contained in with VS Code and then using the terminal start the app (npm start). There are certainly other ways to run and open the app as well.
+
 ![image](https://user-images.githubusercontent.com/77250752/199342669-47e7cba2-92d7-45ce-b2a0-36da1479f845.png)
 
 * If you do not see the terminal when opening VS Code it can be opened by going to the top of your screen, selecting Terminal, and clicking New Terminal.
+
 ![image](https://user-images.githubusercontent.com/77250752/199343030-534ff8a1-d2c3-4625-9608-7c12256ec16c.png)
