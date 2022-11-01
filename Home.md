@@ -31,6 +31,11 @@ Node is required for React.
 
 It can be downloaded here --- https://nodejs.org/en/
 
+Choose 19.0.0 Current and download.
+
+![image](https://user-images.githubusercontent.com/77250752/199337591-8b9b987a-f086-46ec-a34c-934038e33937.png)
+
+
 ## Creating the first app
 
 After Node.js has downloaded one simply needs to open a powershell window in the directory where they want their app to be created (hold shift and right click to open a powershell window in a folder). 
