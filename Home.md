@@ -1,6 +1,6 @@
 
 
-# H1 Getting Started
+# Getting Started
 
 What You Should Already Know
 Before starting with React.JS, you should have intermediate experience in:
