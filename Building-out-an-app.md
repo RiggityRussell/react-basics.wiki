@@ -80,6 +80,9 @@ function Webpage() {
 ReactDOM.render(<Webpage />,document.getElementById("root"))
 ```
 
+
+![image](https://user-images.githubusercontent.com/77250752/199852322-6dbdced3-f7d3-4592-a7b7-6d23816c256e.png)
+
 * We can create function components within React, and other types of components not covered here. See https://www.w3schools.com/REACT/react_components.asp for more examples.
 * For the sake of this lesson though we will just learn the basics.
 * A function is created by declaring and naming it, we follow with parentheses and curly braces.
@@ -99,7 +102,97 @@ ReactDOM.render(<Webpage />,document.getElementById("root"))
 
 ![image](https://user-images.githubusercontent.com/77250752/199851955-91c9b615-26e0-42ea-8150-ea86818901f3.png)
 
+![image](https://user-images.githubusercontent.com/77250752/199852446-965192d8-f4fc-442a-b955-6f79543e3f6e.png)
+
 This is a small sample of what can be created with components in React. Now on to the bigger pieces.
+
+# Bootstrap!
+
+* Now we will do some styling to our app before adding Navigation.
+* Open a new Terminal by clicking the plus to the far right of the open Terminal.
+
+![image](https://user-images.githubusercontent.com/77250752/199853170-27020233-1cb1-4085-b70f-5769876a953c.png)
+
+* enter this into the terminal `npm install react-bootstrap bootstrap`
+* After this runs we can check to see if bootstrap has been installed by checking package.json.
+
+![image](https://user-images.githubusercontent.com/77250752/199853463-f29b8f1c-8cf4-4726-9e42-d2b70b5ec5f1.png)
+
+* Create a new file in the src folder named App.js
+
+* Copy and paste the following code into App.js
+
+
+```
+import 'bootstrap/dist/css/bootstrap.min.css';
+
+function App() {
+    return (
+      <div className="App">
+  
+      </div>
+    );
+  }
+```
+
+In the public/index.html above: <title>React App</title> add the following code:
+
+
+```
+<script src="https://cdn.jsdelivr.net/npm/react/umd/react.production.min.js" crossorigin></script>
+
+<script src="https://cdn.jsdelivr.net/npm/react-dom/umd/react-dom.production.min.js" crossorigin></script>
+
+<script	src="https://cdn.jsdelivr.net/npm/react-bootstrap@next/dist/react-bootstrap.min.js" crossorigin></script>
+
+<script>var Alert = ReactBootstrap.Alert;</script>
+
+```
+
+We will need these scripts for Bootstrap and for the upcoming Navigation.
+
+# Adding a Bootstrap Navbar
+
+* In the src folder add a folder named components
+* Inside the components folder add a file named NavbarComp.js
+* Copy and paste the below code.
+
+
+```
+import React, { Component } from 'react'
+
+export default class Navbarcomp extends Component {
+    render () {
+        return (
+            <div>Navbarcomp</div>
+        )
+    }
+}
+```
+
+* Within the div tag we will create the bootstrap Navbar.
+* Delete the div tag in NavbarComp.js and replace it with the following code.
+
+```
+<div>
+    <Navbar bg="dark" variant="dark" expand="lg">
+        <Container>
+              <Navbar.Brand href="#home">React-Bootstrap</Navbar.Brand>
+              <Navbar.Toggle aria-controls="basic-navbar-nav" />
+              <Navbar.Collapse id="basic-navbar-nav">
+                  <Nav className="me-auto">
+                      <Nav.Link href="#home">Home</Nav.Link>
+                      <Nav.Link href="#about">About</Nav.Link>
+                      <Nav.Link href="#contact">Contact</Nav.Link>
+                  </Nav>
+              </Navbar.Collapse>
+         </Container>
+      </Navbar>
+</div>
+
+```
+
+
 
 
 
