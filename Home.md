@@ -130,3 +130,6 @@ ReactDOM.render("Hello world", document.getElementById("root"));
 ```
 
 
+* Save all changes and observe the new page. It should simply look like this.
+
+![image](https://user-images.githubusercontent.com/77250752/199833610-9d67dd8e-33be-4cde-b1c1-f56b4482f6e6.png)
