@@ -90,4 +90,26 @@ Choose 19.0.0 Current and download.
 
 * When looking at the open folder you should see what is represented in the picture below.
 
+![image](https://user-images.githubusercontent.com/77250752/199827717-50619a6d-e8a1-4352-8f24-20f5fbea615c.png)
 
+We will be deleting almost everything. 
+
+![image](https://user-images.githubusercontent.com/77250752/199827897-86d643c9-b994-46b0-b860-ab5f7b122301.png)
+
+* Everything in the public folder, everything in the src folder, and the README.md can all be deleted.
+
+* Then create and index.html file in the public folder, and an index.js file in the src folder. Copy and paste the below code into the index.html folder.
+
+`<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Basics</title>
+</head>
+<body>
+    <!--Below is the only code we need to add to use React. Everything will be done through the root div.-->
+    <div id="root"></div>
+</body>
+</html>`
