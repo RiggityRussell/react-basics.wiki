@@ -55,6 +55,9 @@ ReactDOM.render(element2, document.getElementById("root"))
 ![image](https://user-images.githubusercontent.com/77250752/199849490-81a5bd45-0dd9-4ca9-ab34-25bb2eeb704e.png)
 
 * Feel free to experiment with creating content within the empty tags to see how it works in real time.
+
+# Components
+
 * Comment out the code you put in, copy and paste the below code.
 
 
@@ -76,3 +79,27 @@ function Webpage() {
 
 ReactDOM.render(<Webpage />,document.getElementById("root"))
 ```
+
+* We can create function components within React, and other types of components not covered here. See https://www.w3schools.com/REACT/react_components.asp for more examples.
+* For the sake of this lesson though we will just learn the basics.
+* A function is created by declaring and naming it, we follow with parentheses and curly braces.
+
+`function Webpage() {} `
+
+* Within the function we can create variables that we can access within our code using curly braces.
+
+![image](https://user-images.githubusercontent.com/77250752/199851554-8bc1e883-5a1e-4574-bf27-1eec6265f72a.png)
+
+
+* To access the code we put inside the function it must be returned. We can build as much of a webpage as we want within this and pass it back.
+
+![image](https://user-images.githubusercontent.com/77250752/199851696-0e012d35-cce1-4202-bca4-5cfcc015e3c0.png)
+
+* Finally the ReactDOM.render comes into play again to push everything to the page. This is done by assigning the function to what amounts to a tag, which must be closed to work correctly.
+
+![image](https://user-images.githubusercontent.com/77250752/199851955-91c9b615-26e0-42ea-8150-ea86818901f3.png)
+
+This is a small sample of what can be created with components in React. Now on to the bigger pieces.
+
+
+
