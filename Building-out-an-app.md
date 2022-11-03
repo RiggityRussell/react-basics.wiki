@@ -2,7 +2,7 @@
 
 * As stated previously, React creates a Virtual DOM in memory. We will look at how the Virtual Dom changes, and how that works without querying the server. React intercepts what would go to the server and change the DOM and changes it in the Virtual DOM instead.
 
-# Everything inside the div tag
+# React Basics
 
 * The app that you are starting with has very little in it at the moment, and we aim to keep it as streamlined as possible.
 
