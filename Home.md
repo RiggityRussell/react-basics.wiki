@@ -104,6 +104,4 @@ We will be deleting almost everything.
 
 *Copy and paste the below code into the index.js file.
 
-`import ReactDOM from "react-dom";
-
-ReactDOM.render("Hello world", document.getElementById("root"));`
+`FIGURE OUT IF WE CAN PUT HTML INTO THIS OR LINK TO THE GITHUB PAGE WHERE THEY CAN TAKE IT`
