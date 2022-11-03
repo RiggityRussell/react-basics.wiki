@@ -43,7 +43,30 @@ Choose 19.0.0 Current and download.
 ![image](https://user-images.githubusercontent.com/77250752/199342095-0b311551-cb43-4d44-96c9-153de80c11e7.png)
 
 ### Creating the app from repository (recommended).
-This is place holder text.
+* Navigate to the Code area of this Github.
+
+![image](https://user-images.githubusercontent.com/77250752/199825222-81dc6c9d-a8d4-4a06-a0fd-426222f4b806.png)
+
+* Click the green Code button on the right and select Download Zip.
+
+![image](https://user-images.githubusercontent.com/77250752/199825387-5ba35882-414d-4c35-8c71-6f8208494696.png)
+
+* From here Extract the files into whatever folder you want.
+* Then using VS Code open the Folder. 
+* You will have to use the Terminal to access a React App. If while creating it you do not see the terminal when opening VS Code it can be opened by going to the top of your screen, selecting Terminal, and clicking New Terminal.
+
+![image](https://user-images.githubusercontent.com/77250752/199343030-534ff8a1-d2c3-4625-9608-7c12256ec16c.png)
+
+* When opening this file from a Zipped download from Github you will need to install the Node.js packages. These are ignored by .gitignore when any react code is uploaded to Github. In the terminal enter `npm install`
+
+![image](https://user-images.githubusercontent.com/77250752/199826466-a049d296-4aa5-4c45-bc77-84ea25e0dc9f.png)
+
+* Once you have done this and all the necessary Node Modules have downloaded you will need to start the app by typing - `npm start`
+
+* This will start the app, and you can see it running in your browser.
+
+* You can skip the next section (Creating the app from scratch) if you followed this section.
+
 
 ### Creating the app from scratch.
 
@@ -63,7 +86,7 @@ This is place holder text.
 
 *  Using the terminal start the app by typing - `npm start`
 
-This will start the app, and you can see it running in your browser.
+* This will start the app, and you can see it running in your browser.
 
 
 
