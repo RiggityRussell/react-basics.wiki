@@ -100,8 +100,33 @@ We will be deleting almost everything.
 
 * Then create and index.html file in the public folder, and an index.js file in the src folder. Copy and paste the below code into the index.html file.
 
-`FIGURE OUT IF WE CAN PUT HTML INTO THIS OR LINK TO THE GITHUB PAGE WHERE THEY CAN TAKE IT`
+
+``` 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Basics</title>
+</head>
+<body>
+    <!--Below is the only code we need to add to use React. Everything will be done through the root div.-->
+    <div id="root"></div>
+</body>
+</html> 
+```
+
+
 
 *Copy and paste the below code into the index.js file.
 
-`FIGURE OUT IF WE CAN PUT HTML INTO THIS OR LINK TO THE GITHUB PAGE WHERE THEY CAN TAKE IT`
+
+
+```
+import ReactDOM from "react-dom";
+
+ReactDOM.render("Hello world", document.getElementById("root"));
+```
+
+
