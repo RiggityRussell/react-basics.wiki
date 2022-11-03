@@ -88,5 +88,6 @@ Choose 19.0.0 Current and download.
 
 * This will start the app, and you can see it running in your browser.
 
+* When looking at the open folder you should see what is represented in the picture below.
 
 
