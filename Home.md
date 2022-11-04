@@ -98,7 +98,7 @@ We will be deleting almost everything.
 
 * Everything in the public folder, everything in the src folder, and the README.md can all be deleted.
 
-* Then create and index.html file in the public folder, and an index.js file in the src folder. Copy and paste the below code into the index.html file.
+* Then create an index.html file in the public folder, and an index.js file in the src folder. Copy and paste the below code into the index.html file.
 
 
 ``` 
