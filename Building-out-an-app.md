@@ -246,6 +246,9 @@ export default class Navbarcomp extends Component {
 
 * Make sure to adjust the Navbrand as well like this: `<Navbar.Brand as={Link} to={"/"}>React-Bootstrap</Navbar.Brand>`
 
+![image](https://user-images.githubusercontent.com/77250752/200089786-3cdf9817-23fe-42cf-abf5-b26bf793dc3e.png)
+
+
 * While still in NavbarComp.js add the following code after the closing `</Navbar>` tag and before the closing `</div>` tag:
 
 
