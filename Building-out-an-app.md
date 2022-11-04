@@ -106,10 +106,19 @@ ReactDOM.render(<Webpage />,document.getElementById("root"))
 
 This is a small sample of what can be created with components in React. Now on to the bigger pieces.
 
-# Bootstrap!
+# Bootstrap and CSS
 
 * Now we will do some styling to our app before adding Navigation.
-* Create a file named App.css in the src folder. 
+* Create a file named App.css in the src folder. Add the following code to the App.css page
+
+```
+.App {
+  text-align: center;
+}
+
+```
+
+
 * Open a new Terminal by clicking the plus to the far right of the open Terminal.
 
 ![image](https://user-images.githubusercontent.com/77250752/199853170-27020233-1cb1-4085-b70f-5769876a953c.png)
