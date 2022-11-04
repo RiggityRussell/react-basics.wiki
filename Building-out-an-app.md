@@ -109,6 +109,7 @@ This is a small sample of what can be created with components in React. Now on t
 # Bootstrap!
 
 * Now we will do some styling to our app before adding Navigation.
+* Create a file named App.css in the src folder. 
 * Open a new Terminal by clicking the plus to the far right of the open Terminal.
 
 ![image](https://user-images.githubusercontent.com/77250752/199853170-27020233-1cb1-4085-b70f-5769876a953c.png)
@@ -192,7 +193,96 @@ export default class Navbarcomp extends Component {
 
 ```
 
+* Add this import to the top of NavbarComp.js: `import {Container, Nav, Navbar} from 'react-bootstrap';`
+* This will allow us to import multiple pieces of navigation from react-bootstrap.
+* NavbarComnp.js should look as so
+
+![image](https://user-images.githubusercontent.com/77250752/199856395-4ae86bcf-3108-42c9-a021-dfbab2f44fba.png)
+
+* Open src/App.js, at the top of the file add these imports: 
+
+`import NavbarComp from './component/NavbarComp';`
+
+`import './App.css';`
+
+* This will allow us to import the navigation from NavbarComp.js and the css in the App.css page.
+* While still in App.js add the component to the App function between the div’s: `<NavbarComp/>`
+* App.js should look as so.
+
+![image](https://user-images.githubusercontent.com/77250752/199856285-ac312e4c-baa9-43ed-af78-f2e4ea8779d8.png)
+
+# Routing
+
+* Open a new Terminal, and enter: `npm install react-router-dom`
+* After this installs open NavbarComp.js and add this import to the top of the file: `import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";`
+
+* Above the div add the opening tag `<Router>` and at the bottom add the closing tag `</Router>`
+
+![image](https://user-images.githubusercontent.com/77250752/199856972-72bd3891-f4f0-4643-a727-b1f08353fe09.png)
+
+* Next modify the href links to use the routing by replacing the Nav.Link lines.
+
+![image](https://user-images.githubusercontent.com/77250752/199857264-d4372cb2-ea53-4b36-9b0d-91cd4fd09263.png)
+
+* Replace the above links with the following.
+
+```
+     <Nav.Link as={Link} to={"/"}>Home</Nav.Link>
+     <Nav.Link as={Link} to={"/about"}>About</Nav.Link>
+     <Nav.Link as={Link} to={"/contact"}>Contact</Nav.Link>
+```
+
+![image](https://user-images.githubusercontent.com/77250752/199857333-ca9a0c01-fa10-4efa-8cda-6e887a293240.png)
+
+* Make sure to adjust the Navbrand as well like this: `<Navbar.Brand as={Link} to={"/"}>React-Bootstrap</Navbar.Brand>`
+
+* While still in NavbarComp.js add the following code after the closing `</Navbar>` tag and before the closing `</div>` tag:
 
 
+```
+<div>
+    <Routes>
+          <Route path="/about"/>
+          <Route path="/contact"/>
+          <Route path="/"/>
+    </Routes>
+</div>
+```
+![image](https://user-images.githubusercontent.com/77250752/199857875-c781b3f6-c1f3-4c4c-ac61-98ecfa8bd303.png)
+
+* Now to create the pages that you will link them to. Under components create a file named About.js. In the file type rcaf and fill it out with es7+ 
+
+![image](https://user-images.githubusercontent.com/77250752/199858557-fd24f3c4-df71-475f-83e6-1f3f1afa7896.png)
+
+
+* If es7+ fails you (or in my case I failed es7+), it should look like this:
+
+```
+import React from 'react';
+
+export const About = () => {
+    return (
+        <div>About</div>
+    )
+}
+```
+
+![image](https://user-images.githubusercontent.com/77250752/199858724-4988d2d2-ec00-4a3f-bdcf-f0c15ac7a0f3.png)
+
+* You can add header tags around `<h1>About</h1>` here and add any normal html you’d like to this page. Repeat this and create a Contact.js file and Home.js file and utilize the rfac intelli-sense command from es7+, your folder structure should look like this now:
+
+![image](https://user-images.githubusercontent.com/77250752/199858784-c1840156-dd8d-4943-bf5d-caf0f90aab49.png)
+
+* Next you want to import your newly created components into the NavbarComp.js, copy these imports and paste them at the top of the file:
+
+```
+import { About } from './About';
+import { Contact } from './Contact';
+import { Home } from './Home';
+```
+
+* In NavbarComp.js go to the `<Routes>` tag and modify it to look like this:
+
+![image](https://user-images.githubusercontent.com/77250752/199858950-a500a5a9-363e-42bc-ad2b-06b348926127.png)
 
 
