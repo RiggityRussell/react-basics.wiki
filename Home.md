@@ -36,9 +36,7 @@ Choose 19.0.0 Current and download.
 
 ## Creating the first app
 
-* After Node.js has downloaded one simply needs to open a powershell window in the directory where they want their app to be created (hold shift and right click to open a powershell window in a folder). 
-
-![image](https://user-images.githubusercontent.com/77250752/199342095-0b311551-cb43-4d44-96c9-153de80c11e7.png)
+* Below we have laid out 2 options for how to create your app, from the repository or from scratch.
 
 ### Creating the app from repository (recommended).
 * Navigate to the Code area of this Github.
@@ -67,6 +65,10 @@ Choose 19.0.0 Current and download.
 
 
 ### Creating the app from scratch.
+
+* After Node.js has downloaded one simply needs to open a powershell window in the directory where they want their app to be created (hold shift and right click to open a powershell window in a folder). 
+
+![image](https://user-images.githubusercontent.com/77250752/199342095-0b311551-cb43-4d44-96c9-153de80c11e7.png)
 
 * The command to create a new react app is - `npx create-react-app react-basics`
 
