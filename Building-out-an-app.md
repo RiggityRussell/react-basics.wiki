@@ -218,7 +218,7 @@ export default class Navbarcomp extends Component {
 
 * Above the div add the opening tag `<Router>` and at the bottom add the closing tag `</Router>`
 
-![image](https://user-images.githubusercontent.com/77250752/199856972-72bd3891-f4f0-4643-a727-b1f08353fe09.png)
+![image](https://user-images.githubusercontent.com/77250752/199861692-df596a67-468c-439b-88a3-7c2f045bfdf3.png)
 
 * Next modify the href links to use the routing by replacing the Nav.Link lines.
 
@@ -248,7 +248,7 @@ export default class Navbarcomp extends Component {
     </Routes>
 </div>
 ```
-![image](https://user-images.githubusercontent.com/77250752/199857875-c781b3f6-c1f3-4c4c-ac61-98ecfa8bd303.png)
+![image](https://user-images.githubusercontent.com/77250752/199861847-cefd7559-887e-4bc2-ae40-9415d4e09e74.png)
 
 * Now to create the pages that you will link them to. Under components create a file named About.js. In the file type rcaf and fill it out with es7+ 
 
@@ -285,4 +285,6 @@ import { Home } from './Home';
 
 ![image](https://user-images.githubusercontent.com/77250752/199858950-a500a5a9-363e-42bc-ad2b-06b348926127.png)
 
+* You can now view your app in the browser and it should look like this:
 
+![image](https://user-images.githubusercontent.com/77250752/199861980-91242d00-a79b-440d-8365-dde682d95997.png)
