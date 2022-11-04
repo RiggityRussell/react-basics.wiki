@@ -146,7 +146,7 @@ function App() {
   }
 ```
 
-In the public/index.html above: <title>React App</title> add the following code:
+* In the public/index.html above: <title>React App</title> add the following code:
 
 
 ```
@@ -160,7 +160,7 @@ In the public/index.html above: <title>React App</title> add the following code:
 
 ```
 
-We will need these scripts for Bootstrap and for the upcoming Navigation.
+* We will need these scripts for Bootstrap and for the upcoming Navigation.
 
 # Adding a Bootstrap Navbar
 
