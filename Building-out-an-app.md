@@ -211,7 +211,7 @@ export default class Navbarcomp extends Component {
 
 * Open src/App.js, at the top of the file add these imports: 
 
-`import NavbarComp from './component/NavbarComp';`
+`import NavbarComp from './components/NavbarComp';`
 
 `import './App.css';`
 
