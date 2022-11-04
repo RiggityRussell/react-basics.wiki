@@ -144,6 +144,7 @@ function App() {
       </div>
     );
   }
+export default App;
 ```
 
 * In the public/index.html above: <title>React App</title> add the following code:
