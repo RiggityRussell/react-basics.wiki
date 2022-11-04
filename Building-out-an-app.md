@@ -104,7 +104,8 @@ ReactDOM.render(<Webpage />,document.getElementById("root"))
 
 ![image](https://user-images.githubusercontent.com/77250752/199852446-965192d8-f4fc-442a-b955-6f79543e3f6e.png)
 
-This is a small sample of what can be created with components in React. Now on to the bigger pieces.
+* This is a small sample of what can be created with components in React. Now on to the bigger pieces.
+* Comment out or delete everything within index.js except for `import ReactDOM from "react-dom";` at the top
 
 # Bootstrap and CSS
 
