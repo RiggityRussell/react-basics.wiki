@@ -225,6 +225,10 @@ export default class Navbarcomp extends Component {
 # Routing
 
 * Open a new Terminal, and enter: `npm install react-router-dom`
+
+![image](https://user-images.githubusercontent.com/77250752/200095782-ea12a46e-7da3-4b77-b50d-84ef9ca6dc7b.png)
+
+
 * After this installs open NavbarComp.js and add this import to the top of the file: `import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";`
 
 * Above the div add the opening tag `<Router>` and at the bottom add the closing tag `</Router>`
