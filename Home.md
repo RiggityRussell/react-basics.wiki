@@ -19,6 +19,8 @@ Before starting with React.JS, you should have intermediate experience in:
 * CSS
 * JavaScript
 
+You should also have Visual Studio Code downloaded and ready to use.
+
 ## What is React?
 React, sometimes referred to as a frontend JavaScript framework, is a JavaScript library created by Facebook.
 
