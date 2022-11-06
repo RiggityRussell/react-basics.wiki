@@ -1,6 +1,6 @@
 # The Virtual DOM
 
-* As stated previously, React creates a Virtual DOM in memory. We will look at how the Virtual Dom changes, and how that works without querying the server. React intercepts what would go to the server and change the DOM and changes it in the Virtual DOM instead.
+* As stated previously, React creates a Virtual DOM in memory. We will look at how the Virtual DOM changes, and how that works without querying the server. React intercepts what would go to the server and change the DOM and changes it in the Virtual DOM instead.
 
 # React Basics
 
