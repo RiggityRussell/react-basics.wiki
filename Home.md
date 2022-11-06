@@ -4,8 +4,8 @@
 This wiki will guide you through the basics of how React works, and some of its most important features.
 The user will learn the following,
 * How to create a React app.
-* What a Virtual Dom is.
-* Understand how a Virtual Dom works.
+* What a Virtual DOM is.
+* Understand how a Virtual DOM works.
 * Understand JSX and how it works with React.
 * Routing and how to create pages in React.
 * What a component is and how to create them.
