@@ -218,7 +218,7 @@ export default class Navbarcomp extends Component {
 
 * Add this import to the top of NavbarComp.js: `import {Container, Nav, Navbar} from 'react-bootstrap';`
 * This will allow us to import multiple pieces of navigation from react-bootstrap.
-* NavbarComnp.js should look as so
+* NavbarComp.js should look as so
 
 ![image](https://user-images.githubusercontent.com/77250752/199856395-4ae86bcf-3108-42c9-a021-dfbab2f44fba.png)
 
