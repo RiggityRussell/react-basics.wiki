@@ -303,7 +303,7 @@ import { Home } from './Home';
 
 ![image](https://user-images.githubusercontent.com/77250752/199858950-a500a5a9-363e-42bc-ad2b-06b348926127.png)
 
-* Open index.js and copy paste the below code.
+* Open index.js and copy paste the below code. This code creates an object called root, that will use the createRoot to return the root we have in index.html. From there we use the object root, and this displays a piece of JSX into the React root’s browser DOM node.
 
 
 ```
@@ -312,9 +312,7 @@ import App from './App';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
-
     <App />
-
 );
 ```
 
@@ -323,7 +321,7 @@ root.render(
 ![image](https://user-images.githubusercontent.com/77250752/200090839-e338adad-cfe2-4ea3-84bd-5c97e032470f.png)
 
 
-* Reading from the top to bottom on the index.js page we import React from react, the ReactDOM, so we can change just what needs to be changed in the app, import App from App.js. 
+* Reading from the top to bottom on the index.js page we import React from react, and the ReactDOM, so we can change just what needs to be changed in the app, and we import App from App.js. 
 * When we are rendering the actual app we still pass it through the root tag from index.html.
 
 * You can now view your app in the browser and it should look like this:
