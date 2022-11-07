@@ -270,15 +270,15 @@ export default class Navbarcomp extends Component {
 
 
 ```
-<div>
-    <Routes>
-          <Route path="/about"/>
-          <Route path="/contact"/>
-          <Route path="/"/>
-    </Routes>
-</div>
+     <div>
+         <Routes>
+            <Route path="/about" element={<About/>}/>
+            <Route path="/contact" element={<Contact/>}/>
+            <Route path="/" element={<Home/>}/>
+         </Routes>
+     </div>
 ```
-![image](https://user-images.githubusercontent.com/77250752/199861847-cefd7559-887e-4bc2-ae40-9415d4e09e74.png)
+![image](https://user-images.githubusercontent.com/77250752/200437588-286dcda6-62d8-4b56-9f62-27652cbf4f6c.png)
 
 
 * Click on extensions to the left of the page and type `es7+` into the search bar and install ES&+ React/Redux Extension.
