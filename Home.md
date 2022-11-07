@@ -45,6 +45,8 @@ Choose 19.0.0 Current and download.
 
 ![image](https://user-images.githubusercontent.com/77250752/199337591-8b9b987a-f086-46ec-a34c-934038e33937.png)
 
+* To follow along with a video click here - 
+
 
 ## Creating the first app
 
