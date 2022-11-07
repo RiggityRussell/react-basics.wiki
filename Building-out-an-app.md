@@ -347,4 +347,4 @@ root.render(
 
 ![image](https://user-images.githubusercontent.com/77250752/199861980-91242d00-a79b-440d-8365-dde682d95997.png)
 
-* This is essentially the end of the lesson, but if you want to add one last thing, head to page 3.
+* Head to page 3 for the final part of the lesson!
