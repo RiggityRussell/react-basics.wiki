@@ -53,5 +53,5 @@ function Clock(){
 * Notice how it is constantly changing within the Virtual DOM, this shows the power of the Virtual DOM. Click between Home, Contact and About to see how the Clock is working to change completely separately from the rest of the page.
 
 * You did it! Great Job. Below is the link to our Quiz
-* INSERT QUIZ HERE.
+* (https://docs.google.com/forms/d/1pJlKwmfLp8PmyJIupgalBfwCkOCoHPhsbRUo0Q2ONOs/edit?ts=63621989)
 
