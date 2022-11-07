@@ -286,7 +286,7 @@ export default class Navbarcomp extends Component {
 ![image](https://user-images.githubusercontent.com/77250752/200218777-099fc826-2700-45b4-b780-d6f09a26536f.png)
 
 * Now to create the pages that you will link them to. Under components create a file named About.js.
-* In the file type rcaf and fill it out with es7+ 
+* In the file type rafc and fill it out with es7+ 
 
 ![image](https://user-images.githubusercontent.com/77250752/199858557-fd24f3c4-df71-475f-83e6-1f3f1afa7896.png)
 
