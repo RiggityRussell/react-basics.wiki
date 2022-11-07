@@ -30,7 +30,7 @@ function Clock(){
 
 * The code above is a little more complicated, and has introduced some things we have not discussed yet. We will briefly go over these, but not linger on them.
 * useState is known as a Hook, Hooks allow function components to have access to state and other React features.
-* The React useState Hook allows us to track state in a function component. State generally refers to data or properties that need to be tracking in an application.
+* The React useState Hook allows us to track state in a function component. State generally refers to data or properties that need to be tracked in an application.
 * useEffect is another Hook which allows you to perform side effects in your components. Some examples of side effects are: fetching data, directly updating the DOM, and timers.
 * Within the code block we are creating a function component and creating a date variable that will update every second, or 1000 milliseconds. We then return that every second.
 * We finally export Clock, allowing us to import it in the App.js file, which is what we do next.
