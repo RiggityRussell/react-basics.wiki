@@ -106,6 +106,15 @@ ReactDOM.render(<Webpage />,document.getElementById("root"))
 
 * This is a small sample of what can be created with components in React. Now on to the bigger pieces.
 * Comment out or delete everything within index.js except for `import ReactDOM from "react-dom";` at the top
+* Add the following code to index.js
+
+```
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+    <App />
+);
+```
+
 
 # Bootstrap and CSS
 
