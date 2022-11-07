@@ -105,7 +105,10 @@ ReactDOM.render(<Webpage />,document.getElementById("root"))
 ![image](https://user-images.githubusercontent.com/77250752/199852446-965192d8-f4fc-442a-b955-6f79543e3f6e.png)
 
 * This is a small sample of what can be created with components in React. Now on to the bigger pieces.
-* Comment out or delete everything within index.js except for `import ReactDOM from "react-dom";` at the top
+* Comment out or delete everything within index.js except for
+`import React from 'react'`
+and 
+`import ReactDOM from "react-dom";` at the top
 * Add the following code to index.js
 
 ```
@@ -277,7 +280,13 @@ export default class Navbarcomp extends Component {
 ```
 ![image](https://user-images.githubusercontent.com/77250752/199861847-cefd7559-887e-4bc2-ae40-9415d4e09e74.png)
 
-* Now to create the pages that you will link them to. Under components create a file named About.js. In the file type rcaf and fill it out with es7+ 
+
+* Click on extensions to the left of the page and type `es7+` into the search bar and install ES&+ React/Redux Extension.
+
+![image](https://user-images.githubusercontent.com/77250752/200218777-099fc826-2700-45b4-b780-d6f09a26536f.png)
+
+* Now to create the pages that you will link them to. Under components create a file named About.js.
+* In the file type rcaf and fill it out with es7+ 
 
 ![image](https://user-images.githubusercontent.com/77250752/199858557-fd24f3c4-df71-475f-83e6-1f3f1afa7896.png)
 
