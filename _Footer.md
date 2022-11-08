@@ -4,4 +4,4 @@
 
 ## [Doug Smyka](https://github.com/smykad)
 
-## [Russell Arlt](https://github.com/RiggityRussell)
+## [Russell Arlt](https://github.com/RiggityRussell) 👯 🥇 🍔 
