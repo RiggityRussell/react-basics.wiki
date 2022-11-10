@@ -48,10 +48,8 @@ function Clock(){
 
 * Now for the final piece of the puzzle. Inspect the Clock on the running page.
 
-![image](https://user-images.githubusercontent.com/77250752/200202126-fb99a944-4013-46ea-b72e-67eff2ae88bd.png)
-
-* Notice how it is constantly changing within the Virtual DOM, this shows the power of the Virtual DOM. Click between Home, Contact and About to see how the Clock is working to change completely separately from the rest of the page.
-
-* You did it! Great Job. Below is the link to our Quiz
-* (https://docs.google.com/forms/d/1pJlKwmfLp8PmyJIupgalBfwCkOCoHPhsbRUo0Q2ONOs/edit?ts=63621989)
-
+# Resources -
+https://nodejs.org/en/
+https://www.w3schools.com/REACT/default.asp
+https://v5.reactrouter.com/web/guides/quick-start
+https://react-bootstrap.github.io/
