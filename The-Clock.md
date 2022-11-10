@@ -48,6 +48,10 @@ function Clock(){
 
 * Now for the final piece of the puzzle. Inspect the Clock on the running page.
 
+# Assessment
+
+https://docs.google.com/forms/d/1pJlKwmfLp8PmyJIupgalBfwCkOCoHPhsbRUo0Q2ONOs/edit
+
 # Resources
 
 https://nodejs.org/en/
