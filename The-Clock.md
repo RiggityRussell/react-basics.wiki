@@ -50,6 +50,8 @@ function Clock(){
 
 # Assessment
 
+* Below is the link to the Quiz for our Wiki.
+
 https://docs.google.com/forms/d/1pJlKwmfLp8PmyJIupgalBfwCkOCoHPhsbRUo0Q2ONOs/edit
 
 # Resources
