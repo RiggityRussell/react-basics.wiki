@@ -76,7 +76,7 @@ Choose 19.0.0 Current and download.
 * This will start the app, and you can see it running in your browser.
 
 * You can skip the next section (Creating the app from scratch) if you followed this section. Proceed to Page 2
-
+* https://github.com/RiggityRussell/react-basics/wiki/Building-out-an-app
 
 ### Creating the app from scratch.
 
@@ -149,3 +149,5 @@ ReactDOM.render("Hello world", document.getElementById("root"));
 ![image](https://user-images.githubusercontent.com/77250752/199833610-9d67dd8e-33be-4cde-b1c1-f56b4482f6e6.png)
 
 * Proceed to Page 2
+
+* https://github.com/RiggityRussell/react-basics/wiki/Building-out-an-app
