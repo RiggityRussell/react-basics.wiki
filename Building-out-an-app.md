@@ -348,3 +348,4 @@ root.render(
 ![image](https://user-images.githubusercontent.com/77250752/199861980-91242d00-a79b-440d-8365-dde682d95997.png)
 
 * Head to page 3 for the final part of the lesson!
+* https://github.com/RiggityRussell/react-basics/wiki/The-Clock
