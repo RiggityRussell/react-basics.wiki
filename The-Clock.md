@@ -48,8 +48,12 @@ function Clock(){
 
 * Now for the final piece of the puzzle. Inspect the Clock on the running page.
 
-# Resources -
+# Resources
+
 https://nodejs.org/en/
+
 https://www.w3schools.com/REACT/default.asp
+
 https://v5.reactrouter.com/web/guides/quick-start
+
 https://react-bootstrap.github.io/
